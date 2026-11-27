@@ -1,8 +1,9 @@
 SPDX-License-Identifier: MIT
 
-MIT License
+MIT License — news-image-20261126 entry (b159, layout V155)
 
 Copyright (c) 2026 GptEY9HUMNrdBAM5GazPRMS4hvryy1vAXvcM6Mgc8FyB
+Copyright (c) 2026 akbare12 (news-26-b159-numbers, make.fun entry)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -21,3 +22,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Revision note (27 Nov 2026): entry revised to replace one ALSO item (NATO
+AWACS, a 23-Nov story) with "S&P futures +0.5% as Wall St shuts for
+Thanksgiving [C]" (26 Nov, verified); license terms unchanged. The revision
+touches only the ALSO band of the rendered image (gen.py); the map, pins,
+heroes, cards, DATE CHECK and timeline are untouched.
